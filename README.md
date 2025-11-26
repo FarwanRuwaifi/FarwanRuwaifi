@@ -4,8 +4,8 @@
 
 ## 💻 Tech Stack I'm Learning & Loving:
 - 🔥 **Python** = for AI and future data projects.
-- 🌐 **HTML**, **CSS**, **JavaScript** = for building a website.
-- 🛢️ Planning to learn **MySQL** soon.
+- 🌐 **HTML**, **CSS**, **JavaScript** = for building a website (though I am gonna learn it after python)
+- 🛢️ Planning to learn **MySQL** soon...
   
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
