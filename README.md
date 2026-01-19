@@ -2,21 +2,15 @@
 
 🎓 I'm a passionate **student** on a journey to become a **Web Developer** and dive into the world of **AI**.
 
-## 💻 Tech Stack I'm Learning & Loving:
-- 🔥 **Python** = for AI and future data projects.
-- 🌐 **HTML**, **CSS**, **JavaScript** = for building a website (though I am gonna learn it after python)
-- 🛢️ Planning to learn **MySQL** soon...
-  
+## 💻 What I'm learning:
+I am learning **Python** to make apps, work with interesting projects, dive into the world of AI, and increase my overall knowledge of 
+computer science.
+
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ## 🚀 My Goals:
 - Build cool websites and apps.
 - Create projects using AI and automation.
-- Learn full-stack development.
 
 ## 📫 Connect With Me!
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](farwanruwaifi.cs@gmail.com)
